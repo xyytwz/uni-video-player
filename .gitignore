@@ -5,3 +5,4 @@ dist/
 .qoder/
 *.local
 .DS_Store
+release/
